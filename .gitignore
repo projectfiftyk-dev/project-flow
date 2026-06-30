@@ -9,35 +9,59 @@ dist/
 web-build/
 expo-env.d.ts
 
-# Native
+# Native builds
 .kotlin/
+/ios
+/android
 *.orig.*
 *.jks
 *.p8
 *.p12
 *.key
 *.mobileprovision
+*.keystore
 
 # Metro
 .metro-health-check*
 
-# debug
+# Debug logs
 npm-debug.*
 yarn-debug.*
 yarn-error.*
 
 # macOS
 .DS_Store
-*.pem
+.AppleDouble
+.LSOverride
 
-# local env files
-.env*.local
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
 
-# typescript
+# Linux
+*~
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# TypeScript
 *.tsbuildinfo
 
-example
+# Editor directories
+.vscode/
+.idea/
+*.swp
+*.swo
 
-# generated native folders
-/ios
-/android
+# Temporary / test output
+coverage/
+.nyc_output/
+
+# EAS / Expo Application Services
+.easignore
+
+example

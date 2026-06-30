@@ -22,6 +22,11 @@ export default function QuizListScreen() {
 
   return (
     <SafeAreaView style={styles.safe} edges={['bottom']}>
+      <Pressable style={styles.matchBanner} onPress={() => router.push('/match')}>
+        <Text style={styles.matchBannerTitle}>Play vs Others</Text>
+        <Text style={styles.matchBannerSub}>1v1 or 1v4 — real-time matches</Text>
+      </Pressable>
+
       <SectionList
         sections={sections}
         keyExtractor={(item) => item.id}
@@ -81,5 +86,22 @@ const styles = StyleSheet.create({
   },
   separator: {
     height: 8,
+  },
+  matchBanner: {
+    margin: 16,
+    marginBottom: 0,
+    padding: 18,
+    borderRadius: 12,
+    backgroundColor: '#000',
+  },
+  matchBannerTitle: {
+    fontSize: 17,
+    fontWeight: '700',
+    color: '#fff',
+  },
+  matchBannerSub: {
+    fontSize: 13,
+    color: '#aaa',
+    marginTop: 3,
   },
 });

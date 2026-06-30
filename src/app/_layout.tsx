@@ -10,6 +10,7 @@ export default function RootLayout() {
         <Stack.Screen name="quiz/[quizId]" options={{ title: 'Quiz' }} />
         <Stack.Screen name="quiz/[quizId]/play" options={{ title: 'Playing', headerBackVisible: false }} />
         <Stack.Screen name="quiz/[quizId]/results" options={{ title: 'Results', headerBackVisible: false }} />
+        <Stack.Screen name="match" options={{ headerShown: false }} />
       </Stack>
     </ThemeProvider>
   );
